@@ -107,6 +107,12 @@ python tests/test_core.py
 
 ---
 
+## 作者说明与反馈 / About & Feedback
+
+我是 2025 级研究生，预计于 2028 年毕业。我在 GPT 和 Gemini 的帮助下完成了这个项目。
+
+如果你对项目有任何建议，欢迎发邮件至 [2512671668@qq.com](mailto:2512671668@qq.com)。在我毕业前，只要相关 AI 服务的订阅仍然有效，我就会根据大家的建议持续改进这个项目。
+
 ## 作者与许可协议 / Author & License
 
 - **作者 / Author**: HSIAO ([@ZhiJieH-mat](https://github.com/ZhiJieH-mat)) · ORCID: [0009-0009-6017-0128](https://orcid.org/0009-0009-6017-0128)
