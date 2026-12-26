@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "material": "Poly(vinylidene fluoride) (PVDF)",
+    "mode": "Transmission FTIR",
+    "version": "1.0.0",
+    "authority_standard": "SCI Q1/Top (Macromolecules, J. Membr. Sci.) & 2021-2023 latest literature",
+    "constants": {
+      "Cai_2017_Gregorio_1994": {
+        "K_840_star_cm2_per_mol": 77000.0,
+        "K_763_cm2_per_mol": 61000.0,
+        "ratio_K840_to_K763": 1.2623,
+        "reference": "Cai et al., RSC Adv. 2017, 7, 15382; Gregorio & Cestari, J. Polym. Sci. B 1994, 32, 859"
+      },
+      "Mireja_Khakhar_2023": {
+        "C_am_star_mol_per_cm3": 0.02624,
+        "K_bar_cm_per_mol": {
+          "am_740": 106900.0,
+          "am_902_5": 352300.0,
+          "alpha_764": 729300.0,
+          "alpha_795": 180400.0,
+          "beta_1277": 6697000.0,
+          "gamma_1234_1250_combined": 4588000.0
+        },
+        "reference": "Mireja & Khakhar, Polym. Eng. Sci. 2023, DOI: 10.1002/pen.26410",
+        "open_pure_spectra_url": "https://data.mendeley.com/datasets/sfbpt6sjb3"
+      }
+    }
+  },
+  "backbone_verification_peaks": [
+    {
+      "center": 881,
+      "range": [
+        872,
+        885
+      ],
+      "ped": "νs(CF2) + νs(CC)",
+      "note": "PVDF本体共有骨架强峰"
+    },
+    {
+      "center": 1071,
+      "range": [
+        1067,
+        1075
+      ],
+      "ped": "νa(CC) - w(CF2) + w(CH2)",
+      "note": "三相共有峰(α 1068.8, β 1072.5, γ 1074.5)，强度 β>α>γ，不宜直接测厚"
+    },
+    {
+      "center": 1176,
+      "range": [
+        1171,
+        1183
+      ],
+      "ped": "νa(CF2) - r(CF2) + r(CH2)",
+      "note": "极强宽峰，对链间H···F静电作用高度敏感"
+    },
+    {
+      "center": 1401,
+      "range": [
+        1398,
+        1406
+      ],
+      "ped": "w(CH2) - νa(CC) / δ(CH2)",
+      "note": "PVDF本体共有强峰"
+    }
+  ],
+  "characteristic_peaks": [
+    {
+      "wavenumber": 764,
+      "range": [
+        762,
+        766
+      ],
+      "phase": "alpha",
+      "level": "primary_exclusive",
+      "ped": "δ(CF2) + δ(CCC)",
+      "warning": null,
+      "refs": [
+        "Kobayashi 1975",
+        "Boccaccio 2002",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 795,
+      "range": [
+        794,
+        797
+      ],
+      "phase": "alpha",
+      "level": "primary_exclusive",
+      "ped": "r(CH2)",
+      "warning": null,
+      "refs": [
+        "Kobayashi 1975",
+        "Boccaccio 2002",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 975,
+      "range": [
+        974,
+        976
+      ],
+      "phase": "alpha",
+      "level": "exclusive",
+      "ped": "t(CH2)",
+      "warning": null,
+      "refs": [
+        "Kobayashi 1975",
+        "Boccaccio 2002",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 532,
+      "range": [
+        531,
+        533
+      ],
+      "phase": "alpha",
+      "level": "exclusive",
+      "ped": "δ(CF2)",
+      "warning": "区别于有序γ相539 cm⁻¹肩峰",
+      "refs": [
+        "Kobayashi 1975",
+        "Tashiro 1981",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 614,
+      "range": [
+        612,
+        615
+      ],
+      "phase": "alpha",
+      "level": "caution",
+      "ped": "δ(CF2) - δ'(CCC) (TG构象)",
+      "warning": "非α相绝对独有！高温退火后的高度有序γ相中也存在该峰，判定α相须以763/795 cm⁻¹为准。",
+      "refs": [
+        "Tashiro 1981",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 1275,
+      "range": [
+        1273,
+        1279
+      ],
+      "phase": "beta",
+      "level": "primary_exclusive",
+      "ped": "νs(CF2) - νs(CC) + δ(CCC) (Tm≥4)",
+      "warning": "当β含量较低时易退化为肩峰，导致传统P2VHR法将其低估为0，须切换至多高斯分峰。",
+      "refs": [
+        "Kobayashi 1975",
+        "Boccaccio 2002",
+        "Cai 2017",
+        "Tashiro 2021",
+        "Mireja 2023",
+        "Serra 2023"
+      ]
+    },
+    {
+      "wavenumber": 445,
+      "range": [
+        442,
+        445
+      ],
+      "phase": "beta",
+      "level": "auxiliary_exclusive",
+      "ped": "r(CF2) + r(CH2)",
+      "warning": "吸收较弱",
+      "refs": [
+        "Kobayashi 1975",
+        "Büchtemann 1988",
+        "Cai 2017",
+        "Serra 2023"
+      ]
+    },
+    {
+      "wavenumber": 473,
+      "range": [
+        468,
+        474
+      ],
+      "phase": "beta",
+      "level": "auxiliary_exclusive",
+      "ped": "w(CF2)",
+      "warning": "吸收系数较小",
+      "refs": [
+        "Kobayashi 1975",
+        "Cai 2017",
+        "Serra 2023"
+      ]
+    },
+    {
+      "wavenumber": 1234,
+      "range": [
+        1232,
+        1235
+      ],
+      "phase": "gamma",
+      "level": "primary_exclusive",
+      "ped": "νas(CF2) - r(CF2) (T3序列)",
+      "warning": "专属于γ相（纠正Gregorio 2006）；高精度定量时须与~1250 cm⁻¹肩峰联合积分。",
+      "refs": [
+        "Tashiro 1981",
+        "Boccaccio 2002",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 1250,
+      "range": [
+        1247,
+        1254
+      ],
+      "phase": "gamma",
+      "level": "quant_companion",
+      "ped": "νas(CF2) + w(CH2) (G序列)",
+      "warning": "γ相1234 cm⁻¹的高频肩峰，Mireja 2023定量法需联合积分。",
+      "refs": [
+        "Tashiro 1981",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 811,
+      "range": [
+        810,
+        813
+      ],
+      "phase": "gamma",
+      "level": "primary_exclusive",
+      "ped": "r(CH2) (T3GT3Ḡ)",
+      "warning": "退火有序化后显著增强",
+      "refs": [
+        "Tashiro 1981",
+        "Boccaccio 2002",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 431,
+      "range": [
+        430,
+        433
+      ],
+      "phase": "gamma",
+      "level": "auxiliary_exclusive",
+      "ped": "r(CF2) (TT)",
+      "warning": null,
+      "refs": [
+        "Tashiro 1981",
+        "Gregorio 2006",
+        "Cai 2017"
+      ]
+    },
+    {
+      "wavenumber": 482,
+      "range": [
+        481,
+        485
+      ],
+      "phase": "gamma",
+      "level": "auxiliary_exclusive",
+      "ped": "δ(CF2) - w(CF2)",
+      "warning": null,
+      "refs": [
+        "Tashiro 1981",
+        "Boccaccio 2002",
+        "Cai 2017"
+      ]
+    },
+    {
+      "wavenumber": 776,
+      "range": [
+        775,
+        777
+      ],
+      "phase": "gamma",
+      "level": "ordered_gamma_exclusive",
+      "ped": "r(CH2) (T3G)",
+      "warning": "仅在高温结晶或退火规整γ相中清晰",
+      "refs": [
+        "Tashiro 1981",
+        "Gregorio 2006",
+        "Cai 2017"
+      ]
+    },
+    {
+      "wavenumber": 840,
+      "range": [
+        833,
+        842
+      ],
+      "phase": "beta_gamma_dual",
+      "level": "dual_electroactive",
+      "ped": "β: r(CH2)-νa(CF2)/νs(CF2); γ: νs(CF2)+ν(CC)",
+      "warning": "严禁单独区分β/γ！纯β室温在841.3、纯γ在835.0 cm⁻¹，β吸收系数超γ的2倍，须由1275/1234反推。",
+      "refs": [
+        "Tashiro 1981",
+        "Cai 2017",
+        "Tashiro 2021",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 510,
+      "range": [
+        508,
+        515
+      ],
+      "phase": "beta_gamma_dual",
+      "level": "dual_electroactive",
+      "ped": "δ(CF2)",
+      "warning": "严禁单独区分β/γ！纯β室温在509.0、纯γ在514.0 cm⁻¹，β吸收系数超γ的2倍。",
+      "refs": [
+        "Kobayashi 1975",
+        "Tashiro 1981",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 902.5,
+      "range": [
+        900,
+        905
+      ],
+      "phase": "amorphous",
+      "level": "primary_amorphous",
+      "ped": "非晶区无序分子链振动",
+      "warning": "2023首选非晶相定量肩峰",
+      "refs": [
+        "Makarevich 1965",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 600,
+      "range": [
+        598,
+        602
+      ],
+      "phase": "amorphous",
+      "level": "amorphous_caution",
+      "ped": "非晶区无序分子链振动",
+      "warning": "确证为非晶相峰，严禁误归为β相。",
+      "refs": [
+        "Kobayashi 1975",
+        "Cai 2017",
+        "Mireja 2023"
+      ]
+    },
+    {
+      "wavenumber": 678,
+      "range": [
+        676,
+        680
+      ],
+      "phase": "defect_HH_TT",
+      "level": "chain_defect",
+      "ped": "w(CF2) (-CF2CF2- 头-头缺陷)",
+      "warning": null,
+      "refs": [
+        "Kobayashi 1975",
+        "Boccaccio 2002"
+      ]
+    }
+  ]
+}

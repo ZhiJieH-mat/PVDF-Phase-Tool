@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "PVDF Phase Tool: Desktop Suite for PVDF Polymorph Characterization (1D/2D WAXS & Transmission FTIR)"
+message: "If you use this software in your research, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "HSIAO"
+    orcid: "https://orcid.org/0009-0009-6017-0128"
+repository-code: "https://github.com/ZhiJieH-mat/PVDF-Phase-Tool"
+license: GPL-3.0
+version: "1.3.0"
+date-released: "2026-12-26"
+keywords:
+  - PVDF
+  - polymorph
+  - WAXS
+  - 2D-WAXS
+  - FTIR
+  - Herman orientation factor
+  - peak deconvolution
+  - materials science
